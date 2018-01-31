@@ -18,6 +18,7 @@ Extram で保存したデータは AviUtl のメインメニューから「編�
 
 ## 使い方
 
+以下のサンプルを実際に動作させている[サンプルプロジェクトファイル](https://github.com/oov/aviutl_rampreview/raw/master/example/extram.aup)がダウンロードできます。
 ### 例: 画像データを保存
 
 ```lua
